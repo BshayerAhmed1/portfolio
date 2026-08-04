@@ -455,6 +455,33 @@
             gap: 6px;
         }
 
+        /* تنسيق قسم الخبرة مع الصورة على اليمين */
+        .experience-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .experience-content {
+            flex: 1;
+            min-width: 280px;
+        }
+
+        .experience-thumb {
+            width: 220px;
+            height: 130px;
+            background-color: #0d131a;
+            border: 1px dashed #30363d;
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            flex-shrink: 0;
+        }
+
         /* --- Free-flow Vertical Timeline Style (No Outer Boxes) --- */
         .vertical-timeline {
             position: relative;
@@ -530,6 +557,7 @@
             overflow: hidden;
             color: var(--text-secondary);
             font-size: 0.75rem;
+            margin-top: 10px;
         }
 
         table {
@@ -582,7 +610,7 @@
     <!-- Header Section -->
     <header>
         <div class="header-content">
-            <h1 class="profile-title">Bshayer Ahmed</h1>
+            <h1 class="profile-title">Bshayer Ahmed Abdu</h1>
             <div class="profile-subtitle code-font">
                 <i class="fa-solid fa-shield-halved"></i> Cybersecurity Graduate & Blue Team Specialist
             </div>
@@ -599,7 +627,7 @@
             </p>
 
             <div class="actions-wrapper code-font">
-                <a href="www.linkedin.com/in/bshayer-ahmed-bs1" target="_blank" class="social-btn">
+                <a href="https://www.linkedin.com/in/bshayer-ahmed-bs1" target="_blank" class="social-btn">
                     <i class="fa-brands fa-linkedin"></i> LinkedIn
                 </a>
                 <a href="mailto:bsho_22@Outlook.com" class="social-btn">
@@ -699,11 +727,19 @@
                 <span class="item-date code-font">Aramco Digital / Aug 2025</span>
             </div>
             
-            <ul class="details-list" style="margin-top: 12px;">
-                <li>Independently managed 6 to 8+ escalated SOC incidents daily.</li>
-                <li>Collaborated in a 2-member team to investigate and remediate over 180+ security incidents while ensuring secure root-cause analysis and closure.</li>
-                <li>Verified and documented 3 to 4 compliance requirements for NIST and ISO 27001 readiness.</li>
-            </ul>
+            <div class="experience-container" style="margin-top: 12px;">
+                <div class="experience-content">
+                    <ul class="details-list">
+                        <li>Independently managed 6 to 8+ escalated SOC incidents daily.</li>
+                        <li>Collaborated in a 2-member team to investigate and remediate over 180+ security incidents while ensuring secure root-cause analysis and closure.</li>
+                        <li>Verified and documented 3 to 4 compliance requirements for NIST and ISO 27001 readiness.</li>
+                    </ul>
+                </div>
+                <!-- صورة شهادة أرامكو على اليمين بجانب النقاط -->
+                <div class="experience-thumb">
+                    <img src="PIC/Aramco.jpeg" alt="Aramco Digital Certificate" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+            </div>
         </div>
     </div>
 
@@ -725,8 +761,8 @@
             <div class="project-header">
                 <div class="project-title-area">
                     <h3 class="project-title">Intelligent Honeypot: AI-Enhanced Log Analysis & Anomaly Detection</h3>
-                    <a href="https://github.com/BshayerAhmed1/Ransomware-EDR-Simulation/blob/main/README.md" target="_blank" class="project-link code-font">
-                        <i class="fa-solid fa-arrow-up-right-from-square"></i> View Project / Repository
+                    <a href="https://drive.google.com/file/d/1s5jMH9lf8Gyjantf0mCQuYdFBR2bBlcc/view" target="_blank" class="project-link code-font">
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i> View Project
                     </a>
                 </div>
                 <span class="project-id code-font">[PROJECT-01]</span>
@@ -765,7 +801,7 @@
                 <div class="project-title-area">
                     <h3 class="project-title">Ransomware & EDR Behavioral Defense Simulator</h3>
                     <a href="https://github.com/BshayerAhmed1/Ransomware-EDR-Simulation/blob/main/README.md" target="_blank" class="project-link code-font">
-                        <i class="fa-solid fa-arrow-up-right-from-square"></i> View Project / Repository
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i> GitHub Repository
                     </a>
                 </div>
                 <span class="project-id code-font">[PROJECT-02]</span>
@@ -801,7 +837,7 @@
                 <div class="project-title-area">
                     <h3 class="project-title">Interactive Phishing Awareness Game</h3>
                     <a href="https://donotgetphisihed.netlify.app/" target="_blank" class="project-link code-font">
-                        <i class="fa-solid fa-arrow-up-right-from-square"></i> View Project / Repository
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i> View Project
                     </a>
                 </div>
                 <span class="project-id code-font">[PROJECT-03]</span>
@@ -836,7 +872,7 @@
                 <div class="project-title-area">
                     <h3 class="project-title">Zero-Knowledge Privacy-Preserving Age Verification Simulation</h3>
                     <a href="https://github.com/BshayerAhmed1/ZK-Protocol-Simulation/blob/main/README.md" target="_blank" class="project-link code-font">
-                        <i class="fa-solid fa-arrow-up-right-from-square"></i> View Project / Repository
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i> GitHub Repository
                     </a>
                 </div>
                 <span class="project-id code-font">[PROJECT-04]</span>
@@ -872,7 +908,7 @@
                 <div class="project-title-area">
                     <h3 class="project-title">Heap Overflow Exploit Analysis & Mitigation Lab</h3>
                     <a href="https://canva.link/gi9qn2i0v4bnxnh" target="_blank" class="project-link code-font">
-                        <i class="fa-solid fa-arrow-up-right-from-square"></i> View Project / Repository
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i> View Project
                     </a>
                 </div>
                 <span class="project-id code-font">[PROJECT-05]</span>
@@ -930,8 +966,7 @@
         </article>
     </div>
 
-
-<!-- Awards & Hackathons Section -->
+  <!-- Awards & Hackathons Section -->
     <div class="section-header">
         <i class="fa-solid fa-trophy" style="color: #2563eb;"></i>
         <h2>Awards & Hackathons</h2>
@@ -943,30 +978,34 @@
                 <div class="sec-status-badge" style="background: rgba(37, 99, 235, 0.1); border-color: rgba(37, 99, 235, 0.3); color: #60a5fa;">
                     <div class="pulsing-dot" style="background-color: #2563eb; box-shadow: 0 0 8px #2563eb;"></div> ACHIEVEMENT: 2ND PLACE
                 </div>
-                <span>#~:root@soc-terminal/award-techmeetup4</span>
+                <span>#~:root@soc-terminal/touchlock-hackathon</span>
             </div>
             <div class="project-header">
                 <div class="project-title-area">
-                    <h3 class="project-title">Second Place Winner — TechMeetup4 Hackathon</h3>
+                    <h3 class="project-title"><i class="fa-solid fa-fingerprint" style="color: var(--primary-accent);"></i> Second Place Winner — TechMeetup4 Hackathon (TouchLock Project)</h3>
+                    <span class="project-link code-font" style="color: var(--text-secondary);">
+                        <i class="fa-solid fa-shield-halved"></i> Financial Cybersecurity Track
+                    </span>
                 </div>
                 <span class="project-id code-font">[HACKATHON]</span>
             </div>
-            <p class="project-desc">Secured the 2nd place position in a competitive technical hackathon, demonstrating rapid problem-solving, teamwork, and innovative execution under tight deadlines.</p>
+            <p class="project-desc">Led the cybersecurity team to secure 2nd place in a competitive technical hackathon, developing TouchLock — an innovative biometric security system for financial transactions.</p>
             
             <ul class="details-list">
-                <li>Collaborated effectively with team members to conceptualize, develop, and present a high-impact technical solution.</li>
-                <li>Applied critical thinking and technical skills to overcome complex engineering challenges within strict time constraints.</li>
+                <li>Threat Prevention & Analysis: Addressed critical banking vulnerabilities, tackling identity theft and credit card fraud statistics by replacing traditional passwords with secure fingerprint biometrics.</li>
+                <li>System Integration & Architecture: Designed secure data flows and architecture targeting integration with the Central Bank (SAMA) and POS infrastructure.</li>
+                <li>Strategic & Team Leadership: Directed the security framework, business model (Canvas), and SWOT analysis alongside team members from diverse technical and business backgrounds.</li>
             </ul>
 
             <div class="tech-stack code-font">
-                <span class="tech-badge">Hackathon</span>
-                <span class="tech-badge">Problem-Solving</span>
-                <span class="tech-badge">Teamwork</span>
-                <span class="tech-badge">Rapid Prototyping</span>
+                <span class="tech-badge">Biometric Authentication</span>
+                <span class="tech-badge">Financial Cybersecurity</span>
+                <span class="tech-badge">Vulnerability Assessment</span>
+                <span class="tech-badge">Security Architecture</span>
+                <span class="tech-badge">Team Leadership</span>
             </div>
         </article>
     </div>
-
 
     <!-- 4. Achievements, Training & Activities Free Vertical Timeline -->
     <div class="section-header">
@@ -976,18 +1015,6 @@
 
     <div class="vertical-timeline">
         
-        <!-- Item 1: Tuwaiq Academy -->
-         <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <div class="timeline-content-free">
-                <div class="timeline-title">Second Place Winner</div>
-                <div class="timeline-sub">TechMeetup4 Hackathon</div>
-                <div class="timeline-date code-font">Hackathon Achievement</div>
-                <!--<div class="timeline-thumb">
-<img src="PIC/your-image.png" alt="Timeline Image" style="width: 100%; height: 100%; object-fit: cover;">                </div>
-            </div>-->
-        </div>
-
         <div class="timeline-item">
             <div class="timeline-dot"></div>
             <div class="timeline-content-free">
@@ -995,11 +1022,11 @@
                 <div class="timeline-sub">Tuwaiq Academy (30-Hour Intensive Bootcamp)</div>
                 <div class="timeline-date code-font">Advanced Training</div>
                 <div class="timeline-thumb">
-<img src="PIC/ewpt.jpeg" alt="Timeline Image" style="width: 100%; height: 100%; object-fit: cover;">                </div>
+                    <img src="PIC/ewpt.jpeg" alt="Timeline Image" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
             </div>
         </div>
 
-        <!-- Item 2: STC / Misk Program -->
         <div class="timeline-item">
             <div class="timeline-dot"></div>
             <div class="timeline-content-free">
@@ -1007,11 +1034,11 @@
                 <div class="timeline-sub">STC / Misk Program</div>
                 <div class="timeline-date code-font">Professional Certification</div>
                 <div class="timeline-thumb">
-<img src="PIC/STC.jpeg" alt="Timeline Image" style="width: 100%; height: 100%; object-fit: cover;">                </div>
+                    <img src="PIC/STC.jpeg" alt="Timeline Image" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
             </div>
         </div>
 
-        <!-- Item 3: Coursera / IBM & UC Davis -->
         <div class="timeline-item">
             <div class="timeline-dot"></div>
             <div class="timeline-content-free">
@@ -1019,7 +1046,8 @@
                 <div class="timeline-sub">IBM / Coursera</div>
                 <div class="timeline-date code-font">Online Certification</div>
                 <div class="timeline-thumb">
-<img src="PIC/IBM.jpeg" alt="Timeline Image" style="width: 100%; height: 100%; object-fit: cover;">                </div>
+                    <img src="PIC/IBM.jpeg" alt="Timeline Image" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
             </div>
         </div>
 
@@ -1030,48 +1058,35 @@
                 <div class="timeline-sub">UC Davis / Coursera</div>
                 <div class="timeline-date code-font">Online Certification</div>
                 <div class="timeline-thumb">
-<img src="PIC/UC.jpeg" alt="Timeline Image" style="width: 100%; height: 100%; object-fit: cover;">                </div>
+                    <img src="PIC/UC.jpeg" alt="Timeline Image" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
             </div>
         </div>
 
-        <!-- Item 4 -->
-
-         <!-- Item 9 -->
         <div class="timeline-item">
             <div class="timeline-dot"></div>
             <div class="timeline-content-free">
                 <div class="timeline-title">CCNA Concepts (Self-Study)</div>
                 <div class="timeline-sub">Cisco Certified Network Associate</div>
                 <div class="timeline-date code-font">Independent Study</div>
-               <!--<div class="timeline-thumb">
-                    <span><i class="fa-regular fa-image"></i> Optional Small Image</span>
-                </div>-->
             </div>
         </div>
 
-        <!-- Item 10 -->
         <div class="timeline-item">
             <div class="timeline-dot"></div>
             <div class="timeline-content-free">
                 <div class="timeline-title">CySA+ Concepts (Self-Study)</div>
                 <div class="timeline-sub">CompTIA Cybersecurity Analyst</div>
                 <div class="timeline-date code-font">Independent Study</div>
-               <!-- <div class="timeline-thumb">
-                    <span><i class="fa-regular fa-image"></i> Optional Small Image</span>
-                </div>-->
             </div>
         </div>
         
-          <!-- Item 8 -->
         <div class="timeline-item">
             <div class="timeline-dot"></div>
             <div class="timeline-content-free">
                 <div class="timeline-title">First Phase Completion</div>
                 <div class="timeline-sub">KAUST Academy Program</div>
                 <div class="timeline-date code-font">Technical Training</div>
-               <!--<div class="timeline-thumb">
-                    <span><i class="fa-regular fa-image"></i> Optional Small Image</span>
-                </div>--> 
             </div>
         </div>
 
@@ -1081,9 +1096,6 @@
                 <div class="timeline-title">Exhibitor & Participant</div>
                 <div class="timeline-sub">Civil Defense Day Exhibition</div>
                 <div class="timeline-date code-font">Community & Exhibition</div>
-             <!-- <div class="timeline-thumb">
-                    <span><i class="fa-regular fa-image"></i> Optional Small Image</span>
-                </div>-->  
             </div>
         </div>
 
@@ -1093,28 +1105,17 @@
                 <div class="timeline-title">Speaker & Organizer</div>
                 <div class="timeline-sub">Cybersecurity Awareness Exhibition</div>
                 <div class="timeline-date code-font">University Event</div>
-              <!--<div class="timeline-thumb">
-                    <span><i class="fa-regular fa-image"></i> Optional Small Image</span>
-                </div>-->  
             </div>
         </div>
 
-        <!-- Item 7 -->
         <div class="timeline-item">
             <div class="timeline-dot"></div>
             <div class="timeline-content-free">
                 <div class="timeline-title">Attendee</div>
                 <div class="timeline-sub">Black Hat Conference</div>
                 <div class="timeline-date code-font">Global Security Event</div>
-                <!--<div class="timeline-thumb">
-                    <span><i class="fa-regular fa-image"></i> Optional Small Image</span>
-                </div>--> 
             </div>
         </div>
-
-      
-
-       
 
     </div>
 
