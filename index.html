@@ -137,7 +137,7 @@ if(!still)requestAnimationFrame(draw)}
 h.onpointermove=e=>{const r=h.getBoundingClientRect();m={x:e.clientX-r.left,y:e.clientY-r.top}};
 h.onpointerleave=()=>m={x:-999,y:-999};
 addEventListener('resize',()=>{size();if(still)draw()});size();draw();
-const words=['Incident Response','Blue Team','Reverse Engineering','Web Application Security'],t=document.getElementById('type');
+const words=['Incident Response','Blue Team','Web Application Security'],t=document.getElementById('type');
 let w=0,n=words[0].length,del=true;
 function type(){n+=del?-1:1;t.textContent=words[w].slice(0,n);let ms=del?40:80;
 if(!del&&n===words[w].length){del=true;ms=1600}else if(del&&n===0){del=false;w=(w+1)%words.length}
